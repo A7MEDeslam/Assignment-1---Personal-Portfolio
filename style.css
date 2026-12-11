@@ -1,0 +1,191 @@
+
+body{
+   
+   background: linear-gradient(to right, #0f172a, #3b0764);
+}
+
+.clear-float{
+    clear: both;
+}
+
+.container-nav{
+
+text-align: center;
+
+}
+.nav-bar{
+    background-color: #f2f2f200;
+    padding: 10px;
+   position: fixed;
+    top: 0;
+    width: 100%;
+}
+.nav-element{
+   display: inline-block;
+    margin-right: 16px;
+    background-color: rgb(55, 0, 106);
+    padding: 10px 40px;
+    border-radius: 40px;
+        color: white;
+    
+}
+.nav-element a{
+    text-decoration: none;
+    color: white;
+}
+
+.img-title{
+    width: 100%;
+    display: inline-block;}
+.ahmed-eslam{
+    width: 40%;
+     font-family: "Sora", sans-serif;
+    float: left;
+    /* display: inline-block; */
+}
+
+.discription{
+   width: 60%;
+   padding-top: 150px;
+   padding-left: 150px;
+
+}
+
+.title{
+    margin-bottom: 0;
+    /* margin-bottom: 8px; */
+    font-weight: bold;
+    font-size: 60px;
+    color: white;
+    font-family: "Sora", sans-serif;
+}
+
+.job-title{
+    margin-top: 8px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    font-weight: 400;
+     font-family: "Sora", sans-serif;
+    color: rgb(224 173 255);
+}
+h4{
+    margin-top: 0;
+margin-bottom: 16px;
+    font-size: 20px;
+    font-weight: 400;
+     font-family: "Sora", sans-serif;
+    color: rgb(233, 233, 233);
+}
+i{
+    margin-right: 20px;
+    color: white;
+    font-size: 30px;
+    
+}
+.my-skils{
+    color: white;
+    text-align: center;
+    font-family: "Sora", sans-serif;
+    font-size: 40px;
+    margin-top: 200px;
+}
+
+
+.containe {
+  background-color: rgba(0, 0, 128, 0);
+}
+/* 
+.box1 {
+  width: 50%;
+  margin-left: 20%;
+  background-color: rgb(46, 4, 46);
+ padding: 20px;
+  border-radius: 20px;
+  col
+}
+
+.box2 {
+  width: 30%;
+  margin-left: 60%;
+  background-color: pink;
+} */
+
+.code-skills-text{
+    color: white;
+}
+
+.continer-skill{
+    width: 15%;
+    padding: 20px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    box-shadow: #ffffff;
+    background-color: rgb(22, 4, 43);
+    border-radius: 8px;
+    justify-content: center;
+    text-align: center;
+    float: left;
+    margin-right: 1%;
+}
+.progress-bar{
+    width: 100%;
+    height: 20px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+   margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.progress-bar-fill{
+    height: 100%;
+    border-radius: 10px;
+    background-color: #53078e;
+    /* width: 0%; */
+   
+}
+.company{
+    border-radius: 8px;
+    width: 40%;
+    background-image: linear-gradient(
+    rgba(0, 0, 0, 0.6),
+    rgba(0, 0, 0, 0.6)
+),url('Assets/Hossam-x.png');
+height: 200px;
+    background-size: cover;
+   
+   text-align: center;
+   margin:auto;
+   padding: 100px;
+   margin-bottom: 50px;
+    
+}
+
+.title_company{
+    
+    font-size: 80px;
+    font-weight: bold;
+color: rgb(255, 255, 255);
+
+}
+.disc_company{
+    font-size: 20px;
+    font-weight: bold;
+color: rgb(255, 255, 255);
+}
+
+.company2{
+    margin-top: 50px;
+    border-radius: 8px;
+    width: 40%;
+    background-image: linear-gradient(
+    rgba(0, 0, 0, 0.6),
+    rgba(0, 0, 0, 0.6)
+),url('Assets/elsquare-logo-light-Do9f22L6.png');
+height: 200px;
+    background-size: cover;
+   
+   text-align: center;
+   margin:auto;
+   padding: 100px;;;
+    
+}
